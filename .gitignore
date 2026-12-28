@@ -1,0 +1,6 @@
+build/
+results/
+xcuserdata/
+.DS_Store
+*.p8
+*.keystore

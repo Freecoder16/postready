@@ -1,0 +1,36 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		505200000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		505200000000000000000015 = {isa = PBXBuildFile; fileRef = 505200000000000000000001; };
+		505200000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfTest.swift; sourceTree = "<group>"; };
+		505200000000000000000016 = {isa = PBXBuildFile; fileRef = 505200000000000000000002; };
+		505200000000000000000003 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		505200000000000000000017 = {isa = PBXBuildFile; fileRef = 505200000000000000000003; };
+		505200000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		505200000000000000000018 = {isa = PBXBuildFile; fileRef = 505200000000000000000004; };
+		505200000000000000000005 = {isa = PBXFileReference; lastKnownFileType = folder; path = www; sourceTree = "<group>"; };
+		505200000000000000000019 = {isa = PBXBuildFile; fileRef = 505200000000000000000005; };
+		505200000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		50520000000000000000000A = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PostReady.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		50520000000000000000000B = {isa = PBXGroup; children = (505200000000000000000001, 505200000000000000000002, 505200000000000000000003, 505200000000000000000004, 505200000000000000000005, 505200000000000000000006, ); path = PostReady; sourceTree = "<group>"; };
+		50520000000000000000000C = {isa = PBXGroup; children = (50520000000000000000000A, ); name = Products; sourceTree = "<group>"; };
+		50520000000000000000000D = {isa = PBXGroup; children = (50520000000000000000000B, 50520000000000000000000C, ); sourceTree = "<group>"; };
+		50520000000000000000000E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (505200000000000000000015, 505200000000000000000016, ); runOnlyForDeploymentPostprocessing = 0; };
+		50520000000000000000000F = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		505200000000000000000010 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (505200000000000000000017, 505200000000000000000018, 505200000000000000000019, ); runOnlyForDeploymentPostprocessing = 0; };
+		505200000000000000000011 = {isa = PBXNativeTarget; buildConfigurationList = 505200000000000000000029; buildPhases = (50520000000000000000000E, 50520000000000000000000F, 505200000000000000000010, ); buildRules = (); dependencies = (); name = PostReady; productName = PostReady; productReference = 50520000000000000000000A; productType = "com.apple.product-type.application"; };
+		505200000000000000000012 = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; }; buildConfigurationList = 505200000000000000000028; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 50520000000000000000000D; productRefGroup = 50520000000000000000000C; projectDirPath = ""; projectRoot = ""; targets = (505200000000000000000011, ); };
+		50520000000000000000001E = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		50520000000000000000001F = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; VALIDATE_PRODUCT = YES; }; name = Release; };
+		505200000000000000000020 = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PostReady/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = app.talkvideo.editor; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Debug; };
+		505200000000000000000021 = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PostReady/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = app.talkvideo.editor; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Release; };
+		505200000000000000000028 = {isa = XCConfigurationList; buildConfigurations = (50520000000000000000001E, 50520000000000000000001F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		505200000000000000000029 = {isa = XCConfigurationList; buildConfigurations = (505200000000000000000020, 505200000000000000000021, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 505200000000000000000012;
+}
